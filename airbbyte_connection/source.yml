@@ -1,0 +1,25 @@
+{
+  "name": "MongoDb",
+  "workspaceId": "fe38739c-521a-4263-a19b-63094d77ea02",
+  "definitionId": "b2e713cd-cc36-4c0a-b5bd-b47cb8a0561e",
+  "configuration": {
+    "queue_size": 10000,
+    "database_config": {
+      "password": "******",
+      "username": "admin",
+      "databases": [
+        "weather_db"
+      ],
+      "auth_source": "admin",
+      "cluster_type": "ATLAS_REPLICA_SET",
+      "schema_enforced": true,
+      "connection_string": "mongodb+srv://admin:Ay8YDGtaP6umgkUR@weatherstream.dvofw3l.mongodb.net/?appName=WeatherStream"
+    },
+    "update_capture_mode": "Lookup",
+    "discover_sample_size": 10000,
+    "initial_waiting_seconds": 300,
+    "discover_timeout_seconds": 600,
+    "initial_load_timeout_hours": 8,
+    "invalid_cdc_cursor_position_behavior": "Fail sync"
+  }
+}

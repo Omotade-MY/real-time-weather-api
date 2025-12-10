@@ -1,0 +1,11 @@
+.venv
+.ipynb
+__pycache__/
+.env
+.env.*
+.DS_Store
+.vscode/
+*.log
+*.sqlite3
+*.pyc
+instance/

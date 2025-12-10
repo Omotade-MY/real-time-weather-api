@@ -1,0 +1,8 @@
+{
+  "name": "DuckDB",
+  "workspaceId": "fe38739c-521a-4263-a19b-63094d77ea02",
+  "definitionId": "94bd199c-2ff0-4aa2-b98e-17f0acb72610",
+  "configuration": {
+    "destination_path": "C:\\Users\\USER\\Projects\\warehouse.duckdb"
+  }
+}
